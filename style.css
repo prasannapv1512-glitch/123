@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; 
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    .logo img {
+        font-size: 2.2rem;
+    }
+    .card{
+      scale: calc(1);
+      font-size: small;
+    }   
+
+    
+}
+
+/* Mobile Smartphones (480px Breakpoint) */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column; /* Stacks navbar logo and items */
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 0 10px; /* Adjust link spacing for tight views */
+    }
+    
+    .placeholder-img {
+        height: 200px; /* Scales down container boxes for tiny screens */
+    }
+}
+
+ 
+body {
+  border-bottom: 180px solid  rgb(243, 245, 239);
+    background-image:url(Gemini_Generated_Image_prczc7prczc7prcz.png) ;
+    background-color: rgb(0, 0, 0);
+    background-position-x: center;
+}
+
+  
+
+.header {
+    background-color: rgb(243, 245, 239); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+
+.logo img {
+  height: 100px;
+  transition: 0.5s; 
+   
+}
+.logo img:hover{
+    transform: scale(1.3);
+}
+
+
+.nav {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  display: flex;
+  gap: 45px;
+}
+
+.nav a {
+  color: rgb(0, 0, 0);
+  font-size: 24px;
+  transition: 0.5s;
+}
+
+.nav a:hover {
+    transform:scale(1.5);
+   color: rgb(43, 154, 202);
+}
+
+
+.header-btn button {
+  background: rgb(43, 154, 202);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.5s;
+}
+.header-btn:hover {
+    transform: scale(1.5);
+    color: #000000;
+
+}
+
+.para {
+    background-image: url(e4053a079144ed3b46a0fc6007920290.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: para;
+    background-attachment: fixed;
+    padding: 10%;
+}
+
+.para {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.para h1 {
+  font-size: 50px;
+  color:  rgb(243, 245, 239);
+}
+
+.para h2 {
+  font-size: 50px;
+  color: rgb(43, 154, 202);
+}
+
+.para p {
+  margin-top: 10px;
+  font-size: 14px;
+  color:  rgb(243, 245, 239);
+}
+
+.para button{
+ size: 50px;
+}
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 5s;
+}
+.container :hover{
+  transform:  scale(1.05);
+
+}
+.card {
+    width: 200px;
+    height: 200px;
+    border: 1px solid  rgb(243, 245, 239);
+    border-radius: 20px;
+    text-align: center;
+    padding: 2px;
+}
+.down{
+   font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  color: aliceblue;
+}
+.last{
+  color: rgb(201, 201, 215);
+ }
+
+.all{
+  color: aqua; 
+}
+.tt{
+  width: fit-content;
+   position: relative;
+    top: -0em;
+    left: 9em;
+    width: 0em;
+    scale: calc(1);
+  
+}
+.in{
+  font-family: 'Courier New', Courier, monospace;
+  color: aliceblue;
+   position: relative;
+    top: -15em;
+    left: 0em;
+}
+.pp{
+  scale: calc(0.472);
+  position: relative;
+  top: -52em;
+  left: -31em;
+}
+.ll{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  position: relative;
+  top: -130em;
+  left: 5em;
+  font-size: large;
+  text-shadow: offset-x offset-y blur-radius color;text-shadow: #881515;
+
+}
